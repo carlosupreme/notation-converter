@@ -37,7 +37,7 @@ public class ConverterControlPanel extends JPanel {
         inputField.setBorder(BorderFactory.createCompoundBorder(
             BorderFactory.createLineBorder(AppTheme.BORDER),
             new EmptyBorder(4, 8, 4, 8)));
-        inputField.setText("3 + 4 * (2 - 1)");
+        inputField.setText("((A+B*C)^D*E)/F");
 
         JPanel inputRow = new JPanel(new BorderLayout(6, 0));
         inputRow.setBackground(AppTheme.BG_TOOLBAR);

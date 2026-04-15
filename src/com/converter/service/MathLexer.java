@@ -61,10 +61,10 @@ public class MathLexer {
                 continue;
             }
 
-            // Operador de dos caracteres: ** como alias de ^ (para teclados con tecla muerta)
-            if (c == '*' && i + 1 < expr.length() && expr.charAt(i + 1) == '*') {
+            // Operador de potencia: ^ 
+            if (c == '^') {
                 tokens.add(new MathToken(MathTokenType.OPERATOR, "^", tokens.size()));
-                i += 2;
+                i ++;
                 continue;
             }
 
